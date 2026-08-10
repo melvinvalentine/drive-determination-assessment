@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>What Drives You?</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <main class="page-wrapper">
+
+        <!-- ======================================
+             WELCOME SCREEN
+        ======================================= -->
+
+        <section class="welcome-card" id="welcomeScreen">
+
+            <div class="brand-header">
+
+                <div class="series-label">
+                    FOUNDATION I: DRIVE & DETERMINATION
+                </div>
+
+                <img
+                    src="logo.png"
+                    alt="Elevate University"
+                    class="elevate-logo"
+                >
+
+            </div>
+
+            <h1>What Drives You?</h1>
+
+            <p class="subtitle">
+                A Drive & Determination Self-Reflection
+            </p>
+
+            <div class="intro">
+
+                <p class="lead">
+                    What helps you stay engaged, energized, and able to keep moving forward?
+                </p>
+
+                <p>
+                    This short self-reflection gives you a snapshot of three areas
+                    that can influence your drive:
+                    <strong>
+                        choice and ownership, capability and growth,
+                        and connection and support.
+                    </strong>
+                </p>
+
+                <p>
+                    There are no right or wrong answers. Your results are not meant
+                    to label you. Think of them as a starting point for greater
+                    self-awareness as you move through Foundation I.
+                </p>
+
+            </div>
+
+            <div class="series-preview">
+
+                <h2>You'll revisit these ideas throughout:</h2>
+
+                <div class="training-grid">
+
+                    <div class="training-card spark">
+
+                        <span class="training-number">
+                            01
+                        </span>
+
+                        <h3>Spark</h3>
+
+                        <p>
+                            What fuels my drive?
+                        </p>
+
+                    </div>
+
+                    <div class="training-card balance">
+
+                        <span class="training-number">
+                            02
+                        </span>
+
+                        <h3>
+                            Burnout, Boundaries &amp; Balance
+                        </h3>
+
+                        <p>
+                            What tends to drain it?
+                        </p>
+
+                    </div>
+
+                    <div class="training-card change">
+
+                        <span class="training-number">
+                            03
+                        </span>
+
+                        <h3>
+                            The Change Journey
+                        </h3>
+
+                        <p>
+                            What helps me keep moving when things change?
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="welcome-action">
+
+                <button
+                    class="primary-btn"
+                    id="beginButton"
+                >
+                    Begin My Reflection
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             DIRECTIONS SCREEN
+        ======================================= -->
+
+        <section
+            class="directions-card hidden"
+            id="directionsScreen"
+        >
+
+            <div class="brand-header">
+
+                <div class="series-label">
+                    FOUNDATION I: DRIVE & DETERMINATION
+                </div>
+
+                <img
+                    src="logo.png"
+                    alt="Elevate University"
+                    class="elevate-logo"
+                >
+
+            </div>
+
+            <p class="eyebrow">
+                WHAT DRIVES YOU?
+            </p>
+
+            <h1 class="directions-title">
+                Before You Begin
+            </h1>
+
+            <p class="directions-intro">
+                Think about your experiences over the
+                <strong>past few months</strong>.
+                For each statement, choose the response that best reflects
+                how true it has been for you.
+            </p>
+
+
+            <!-- Response Scale -->
+
+            <div class="response-scale">
+
+                <div class="scale-option">
+                    <span class="scale-number">1</span>
+                    <span>No agreement</span>
+                </div>
+
+                <div class="scale-option">
+                    <span class="scale-number">2</span>
+                </div>
+
+                <div class="scale-option">
+                    <span class="scale-number">3</span>
+                    <span>Some agreement</span>
+                </div>
+
+                <div class="scale-option">
+                    <span class="scale-number">4</span>
+                </div>
+
+                <div class="scale-option">
+                    <span class="scale-number">5</span>
+                    <span>Much agreement</span>
+                </div>
+
+            </div>
+
+
+            <!-- Foundation Connection -->
+
+            <div class="reflection-note">
+
+                <h2>
+                    Keep your results with you.
+                </h2>
+
+                <p>
+                    Your results are meant to travel with you through Foundation I.
+                    As you move through each module, use them to reflect on
+                    <strong>
+                        what fuels your drive, what drains it,
+                        and what helps you keep moving when things change.
+                    </strong>
+                </p>
+
+            </div>
+
+
+            <!-- Name Entry -->
+
+            <div class="name-section">
+
+                <label for="userName">
+                    Your name
+                </label>
+
+                <input
+                    type="text"
+                    id="userName"
+                    placeholder="Enter your name"
+                    autocomplete="name"
+                >
+
+                <p
+                    class="input-error hidden"
+                    id="nameError"
+                >
+                    Please enter your name before continuing.
+                </p>
+
+            </div>
+
+
+            <p class="privacy-note">
+                Your responses are calculated in your browser.
+                This reflection does not submit your responses to AFK.
+            </p>
+
+
+            <!-- Navigation -->
+
+            <div class="directions-actions">
+
+                <button
+                    class="secondary-btn"
+                    id="backButton"
+                >
+                    Back
+                </button>
+
+                <button
+                    class="primary-btn"
+                    id="startButton"
+                >
+                    Start Assessment
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

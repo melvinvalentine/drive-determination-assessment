@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>What Drives You? | Assessment</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <main class="assessment-page">
+
+        <!-- ======================================
+             ASSESSMENT SCREEN
+        ======================================= -->
+
+        <section
+            class="assessment-card"
+            id="assessmentScreen"
+        >
+
+            <div class="assessment-header">
+
+                <div>
+
+                    <div class="series-label">
+                        FOUNDATION I: DRIVE & DETERMINATION
+                    </div>
+
+                    <p class="assessment-eyebrow">
+                        WHAT DRIVES YOU?
+                    </p>
+
+                </div>
+
+                <div class="assessment-brand">
+
+                    <img
+                        src="logo.png"
+                        alt="Elevate University"
+                        class="elevate-logo"
+                    >
+
+                    <p
+                        class="learner-name"
+                        id="learnerName"
+                    ></p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Progress -->
+
+            <div class="progress-area">
+
+                <div class="progress-text">
+
+                    <span id="questionCounter">
+                        Question 1 of 18
+                    </span>
+
+                    <span id="progressPercent">
+                        6%
+                    </span>
+
+                </div>
+
+                <div
+                    class="progress-track"
+                    role="progressbar"
+                    aria-label="Assessment progress"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="6"
+                    id="progressTrack"
+                >
+
+                    <div
+                        class="progress-fill"
+                        id="progressFill"
+                    ></div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Question -->
+
+            <div class="question-area">
+
+                <p class="question-prompt">
+                    Thinking about the past few months...
+                </p>
+
+                <h1
+                    class="question-text"
+                    id="questionText"
+                ></h1>
+
+
+                <!-- Response Choices -->
+
+                <div
+                    class="answer-options"
+                    id="answerOptions"
+                    role="radiogroup"
+                    aria-label="Select your level of agreement"
+                >
+
+                    <button
+                        type="button"
+                        class="answer-choice"
+                        data-value="1"
+                        role="radio"
+                        aria-checked="false"
+                    >
+                        <span class="answer-number">1</span>
+
+                        <span class="answer-label">
+                            No agreement
+                        </span>
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="answer-choice"
+                        data-value="2"
+                        role="radio"
+                        aria-checked="false"
+                    >
+                        <span class="answer-number">2</span>
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="answer-choice"
+                        data-value="3"
+                        role="radio"
+                        aria-checked="false"
+                    >
+                        <span class="answer-number">3</span>
+
+                        <span class="answer-label">
+                            Some agreement
+                        </span>
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="answer-choice"
+                        data-value="4"
+                        role="radio"
+                        aria-checked="false"
+                    >
+                        <span class="answer-number">4</span>
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="answer-choice"
+                        data-value="5"
+                        role="radio"
+                        aria-checked="false"
+                    >
+                        <span class="answer-number">5</span>
+
+                        <span class="answer-label">
+                            Much agreement
+                        </span>
+                    </button>
+
+                </div>
+
+
+                <p
+                    class="answer-error hidden"
+                    id="answerError"
+                    role="alert"
+                >
+                    Please select a response before continuing.
+                </p>
+
+            </div>
+
+
+            <!-- Navigation -->
+
+            <div class="assessment-navigation">
+
+                <button
+                    type="button"
+                    class="secondary-btn"
+                    id="previousButton"
+                >
+                    Back
+                </button>
+
+                <button
+                    type="button"
+                    class="primary-btn"
+                    id="nextButton"
+                >
+                    Next
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             RESULTS SCREEN
+        ======================================= -->
+
+        <section
+            class="results-card hidden"
+            id="resultsScreen"
+        >
+
+            <div class="brand-header results-brand-header">
+
+                <div class="series-label">
+                    FOUNDATION I: DRIVE & DETERMINATION
+                </div>
+
+                <img
+                    src="logo.png"
+                    alt="Elevate University"
+                    class="elevate-logo"
+                >
+
+            </div>
+
+
+            <p class="results-eyebrow">
+                WHAT DRIVES YOU?
+            </p>
+
+
+            <h1 class="results-heading">
+
+                <span id="resultsName"></span>,
+                here's your
+
+                <br>
+
+                Drive &amp; Determination Snapshot
+
+            </h1>
+
+
+            <p class="results-intro">
+                Your responses offer a snapshot of three areas that can
+                influence how you experience motivation, energy, and
+                forward movement.
+            </p>
+
+
+            <!-- CHOICE & OWNERSHIP -->
+
+            <article class="result-section result-choice">
+
+                <div class="result-top">
+
+                    <div>
+
+                        <p class="result-category">
+                            CHOICE &amp; OWNERSHIP
+                        </p>
+
+                        <h2>
+                            Freedom, alignment and ownership
+                        </h2>
+
+                    </div>
+
+
+                    <div
+                        class="result-score"
+                        aria-label="Choice and Ownership score"
+                    >
+
+                        <span id="autonomyScore">
+                            0
+                        </span>
+
+                        <small>
+                            / 30
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="result-meter">
+
+                    <div
+                        class="result-meter-fill choice-fill"
+                        id="autonomyBar"
+                    ></div>
+
+                </div>
+
+
+                <p>
+                    Notice how much opportunity you have been experiencing
+                    to make choices, act in ways that feel true to you,
+                    and have a sense of ownership in what you do.
+                </p>
+
+            </article>
+
+
+            <!-- CAPABILITY & GROWTH -->
+
+            <article class="result-section result-capability">
+
+                <div class="result-top">
+
+                    <div>
+
+                        <p class="result-category">
+                            CAPABILITY &amp; GROWTH
+                        </p>
+
+                        <h2>
+                            Confidence, effectiveness and challenge
+                        </h2>
+
+                    </div>
+
+
+                    <div
+                        class="result-score"
+                        aria-label="Capability and Growth score"
+                    >
+
+                        <span id="competenceScore">
+                            0
+                        </span>
+
+                        <small>
+                            / 30
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="result-meter">
+
+                    <div
+                        class="result-meter-fill capability-fill"
+                        id="competenceBar"
+                    ></div>
+
+                </div>
+
+
+                <p>
+                    Notice how capable and successful you have been feeling
+                    when facing responsibilities, challenges, and
+                    opportunities to grow.
+                </p>
+
+            </article>
+
+
+            <!-- CONNECTION & SUPPORT -->
+
+            <article class="result-section result-connection">
+
+                <div class="result-top">
+
+                    <div>
+
+                        <p class="result-category">
+                            CONNECTION &amp; SUPPORT
+                        </p>
+
+                        <h2>
+                            Connection, belonging and mutual support
+                        </h2>
+
+                    </div>
+
+
+                    <div
+                        class="result-score"
+                        aria-label="Connection and Support score"
+                    >
+
+                        <span id="relatednessScore">
+                            0
+                        </span>
+
+                        <small>
+                            / 30
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="result-meter">
+
+                    <div
+                        class="result-meter-fill connection-fill"
+                        id="relatednessBar"
+                    ></div>
+
+                </div>
+
+
+                <p>
+                    Notice the degree of connection, belonging, and support
+                    you have been experiencing with the people around you.
+                </p>
+
+            </article>
+
+
+            <!-- PATTERN NOTE -->
+
+            <div class="pattern-note">
+
+                <h2>
+                    Look at the pattern, not just the numbers.
+                </h2>
+
+                <p>
+                    This snapshot is not a grade or a permanent description
+                    of who you are. It reflects how you responded based on
+                    your experiences over the past few months.
+                </p>
+
+                <p>
+                    Different environments, responsibilities, relationships,
+                    and circumstances can change this picture.
+                </p>
+
+            </div>
+
+
+            <!-- FOUNDATION CONNECTION -->
+
+            <section class="foundation-reflection">
+
+                <p class="reflection-eyebrow">
+                    CARRY YOUR SNAPSHOT FORWARD
+                </p>
+
+                <h2>
+                    Three questions to keep with you through Foundation I
+                </h2>
+
+
+                <div class="reflection-grid">
+
+
+                    <div class="reflection-card reflection-spark">
+
+                        <span class="reflection-number">
+                            01
+                        </span>
+
+                        <h3>
+                            Spark
+                        </h3>
+
+                        <p>
+                            What tends to fuel my drive?
+                        </p>
+
+                    </div>
+
+
+                    <div class="reflection-card reflection-balance">
+
+                        <span class="reflection-number">
+                            02
+                        </span>
+
+                        <h3>
+                            Burnout, Boundaries &amp; Balance
+                        </h3>
+
+                        <p>
+                            What tends to drain my drive or make it
+                            harder to sustain?
+                        </p>
+
+                    </div>
+
+
+                    <div class="reflection-card reflection-change">
+
+                        <span class="reflection-number">
+                            03
+                        </span>
+
+                        <h3>
+                            The Change Journey
+                        </h3>
+
+                        <p>
+                            What helps me keep moving forward when
+                            circumstances change?
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- RESULTS FOOTER -->
+
+            <div class="results-footer">
+
+                <p>
+                    As you move through Foundation I, notice when
+                    <strong>
+                        choice, capability, and connection
+                    </strong>
+                    show up in your experience.
+                </p>
+
+
+                <div class="results-actions">
+
+                    <button
+                        type="button"
+                        class="primary-btn"
+                        id="printButton"
+                    >
+                        Print / Save Snapshot
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="secondary-btn"
+                        id="retakeButton"
+                    >
+                        Retake Reflection
+                    </button>
+
+                </div>
+
+
+                <p class="privacy-note results-privacy">
+                    Your responses and results are calculated locally
+                    in your browser and are not submitted to AFK.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
