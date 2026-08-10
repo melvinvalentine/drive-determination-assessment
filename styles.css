@@ -1,5 +1,12 @@
 /* ========================================
-   AFK / Elevate University Color Palette
+   WHAT DRIVES YOU?
+   Foundation I: Drive & Determination
+   Elevate University
+======================================== */
+
+
+/* ========================================
+   AFK / ELEVATE UNIVERSITY COLOR PALETTE
 ======================================== */
 
 :root {
@@ -10,15 +17,25 @@
     --pumpkin: #FF671F;
     --grey: #6F7372;
     --white: #FFFFFF;
+
+    --light-blue: #E8F3FB;
+    --light-mustard: #FFF7D1;
+    --light-pumpkin: #FFF0E8;
+    --light-grey: #F6F8F9;
+    --border-grey: #D8DEDF;
 }
 
 
 /* ========================================
-   Base Page
+   GLOBAL RESET
 ======================================== */
 
 * {
     box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
@@ -31,7 +48,7 @@ body {
         linear-gradient(
             135deg,
             var(--mint) 0%,
-            #ffffff 70%
+            #FFFFFF 70%
         );
 
     color: var(--oxford-blue);
@@ -39,10 +56,11 @@ body {
 
 
 /* ========================================
-   Page Layout
+   GENERAL PAGE LAYOUT
 ======================================== */
 
-.page-wrapper {
+.page-wrapper,
+.assessment-page {
     min-height: 100vh;
 
     display: flex;
@@ -54,13 +72,14 @@ body {
 
 
 /* ========================================
-   Shared Cards
+   MAIN CARDS
 ======================================== */
 
 .welcome-card,
-.directions-card {
+.directions-card,
+.assessment-card,
+.results-card {
     width: 100%;
-    max-width: 1000px;
 
     background: var(--white);
 
@@ -72,9 +91,13 @@ body {
         0 15px 45px rgba(12, 35, 64, 0.12);
 }
 
+
 .welcome-card {
+    max-width: 1000px;
+
     border-top: 8px solid var(--oxford-blue);
 }
+
 
 .directions-card {
     max-width: 850px;
@@ -83,8 +106,46 @@ body {
 }
 
 
+.assessment-card {
+    max-width: 950px;
+
+    border-top: 8px solid var(--oxford-blue);
+}
+
+
+.results-card {
+    max-width: 1000px;
+
+    border-top: 8px solid var(--oxford-blue);
+}
+
+
 /* ========================================
-   Series Label
+   BRAND HEADER
+======================================== */
+
+.brand-header {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: flex-start;
+
+    gap: 25px;
+}
+
+
+.elevate-logo {
+    width: 95px;
+    height: auto;
+
+    object-fit: contain;
+
+    flex-shrink: 0;
+}
+
+
+/* ========================================
+   FOUNDATION SERIES LABEL
 ======================================== */
 
 .series-label {
@@ -107,7 +168,7 @@ body {
 
 
 /* ========================================
-   Main Heading
+   MAIN TYPOGRAPHY
 ======================================== */
 
 h1 {
@@ -122,6 +183,7 @@ h1 {
     letter-spacing: -2px;
 }
 
+
 .subtitle {
     margin-top: 12px;
     margin-bottom: 35px;
@@ -134,7 +196,7 @@ h1 {
 
 
 /* ========================================
-   Introduction
+   WELCOME INTRODUCTION
 ======================================== */
 
 .intro {
@@ -144,6 +206,7 @@ h1 {
 
     line-height: 1.7;
 }
+
 
 .lead {
     font-size: 1.35rem;
@@ -156,7 +219,7 @@ h1 {
 
 
 /* ========================================
-   Learning Series Preview
+   FOUNDATION TRAINING PREVIEW
 ======================================== */
 
 .series-preview {
@@ -164,8 +227,9 @@ h1 {
 
     padding-top: 30px;
 
-    border-top: 1px solid #d9dede;
+    border-top: 1px solid #D9DEDE;
 }
+
 
 .series-preview h2 {
     margin-top: 0;
@@ -175,10 +239,6 @@ h1 {
 }
 
 
-/* ========================================
-   Training Cards
-======================================== */
-
 .training-grid {
     display: grid;
 
@@ -187,15 +247,17 @@ h1 {
     gap: 18px;
 }
 
+
 .training-card {
-    border-radius: 16px;
+    min-height: 170px;
 
     padding: 24px;
 
-    min-height: 170px;
-
     border: 2px solid transparent;
+
+    border-radius: 16px;
 }
+
 
 .training-card h3 {
     margin: 10px 0 8px;
@@ -203,11 +265,13 @@ h1 {
     font-size: 1.15rem;
 }
 
+
 .training-card p {
     margin: 0;
 
     line-height: 1.5;
 }
+
 
 .training-number {
     font-weight: 800;
@@ -221,10 +285,11 @@ h1 {
 /* Spark */
 
 .spark {
-    background: #E8F3FB;
+    background: var(--light-blue);
 
     border-color: var(--blue);
 }
+
 
 .spark .training-number {
     color: var(--blue);
@@ -234,10 +299,11 @@ h1 {
 /* Burnout */
 
 .balance {
-    background: #FFF7D1;
+    background: var(--light-mustard);
 
     border-color: var(--mustard);
 }
+
 
 .balance .training-number {
     color: #695500;
@@ -247,10 +313,11 @@ h1 {
 /* Change */
 
 .change {
-    background: #FFF0E8;
+    background: var(--light-pumpkin);
 
     border-color: var(--pumpkin);
 }
+
 
 .change .training-number {
     color: #A33700;
@@ -258,7 +325,7 @@ h1 {
 
 
 /* ========================================
-   Buttons
+   BUTTONS
 ======================================== */
 
 .welcome-action {
@@ -266,6 +333,7 @@ h1 {
 
     text-align: center;
 }
+
 
 .primary-btn,
 .secondary-btn {
@@ -275,6 +343,7 @@ h1 {
 
     border-radius: 10px;
 
+    font-family: inherit;
     font-size: 1rem;
     font-weight: 700;
 
@@ -282,8 +351,10 @@ h1 {
 
     transition:
         transform 0.15s ease,
-        box-shadow 0.15s ease;
+        box-shadow 0.15s ease,
+        background 0.15s ease;
 }
+
 
 .primary-btn {
     background: var(--oxford-blue);
@@ -292,12 +363,14 @@ h1 {
     border: 2px solid var(--oxford-blue);
 }
 
+
 .primary-btn:hover {
     transform: translateY(-2px);
 
     box-shadow:
         0 6px 16px rgba(12, 35, 64, 0.18);
 }
+
 
 .secondary-btn {
     background: var(--white);
@@ -307,8 +380,13 @@ h1 {
 }
 
 
+.secondary-btn:hover {
+    background: #F3F6F8;
+}
+
+
 /* ========================================
-   Hidden Screens
+   HIDDEN SCREENS
 ======================================== */
 
 .hidden {
@@ -317,25 +395,33 @@ h1 {
 
 
 /* ========================================
-   Directions Screen
+   DIRECTIONS SCREEN
 ======================================== */
 
-.eyebrow {
+.eyebrow,
+.assessment-eyebrow,
+.results-eyebrow,
+.reflection-eyebrow {
     color: var(--blue);
 
-    font-size: 0.85rem;
+    font-size: 0.8rem;
     font-weight: 800;
 
     letter-spacing: 1.5px;
+}
 
+
+.eyebrow {
     margin-bottom: 8px;
 }
+
 
 .directions-title {
     font-size: clamp(2.3rem, 5vw, 3.5rem);
 
     margin-bottom: 25px;
 }
+
 
 .directions-intro {
     max-width: 700px;
@@ -347,7 +433,12 @@ h1 {
 
 
 /* ========================================
-   Response Scale
+   DIRECTIONS RESPONSE SCALE
+
+   IMPORTANT:
+   Numbers 1-5 stay on exactly the same
+   vertical line even though only 1, 3,
+   and 5 have descriptive labels.
 ======================================== */
 
 .response-scale {
@@ -360,61 +451,71 @@ h1 {
     margin: 35px 0;
 }
 
+
 .scale-option {
-    min-height: 105px;
+    min-height: 130px;
 
     display: flex;
     flex-direction: column;
 
-    justify-content: center;
+    justify-content: flex-start;
     align-items: center;
 
     text-align: center;
 
-    padding: 14px 8px;
+    padding: 28px 8px 16px;
 
-    background: #F6F8F9;
+    background: var(--light-grey);
 
-    border: 2px solid #D8DEDF;
+    border: 2px solid var(--border-grey);
 
-    border-radius: 12px;
+    border-radius: 14px;
 
     font-size: 0.9rem;
 }
 
+
 .scale-number {
-    display: block;
+    height: 38px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
 
     color: var(--oxford-blue);
 
-    font-size: 1.6rem;
+    font-size: 1.65rem;
     font-weight: 800;
+
+    line-height: 1;
 
     margin-bottom: 6px;
 }
 
 
 /* ========================================
-   Foundation Reflection Note
+   FOUNDATION REFLECTION NOTE
 ======================================== */
 
 .reflection-note {
-    background: #FFF7D1;
+    margin: 35px 0;
+
+    padding: 22px 24px;
+
+    background: var(--light-mustard);
 
     border-left: 6px solid var(--mustard);
 
     border-radius: 10px;
-
-    padding: 22px 24px;
-
-    margin: 35px 0;
 }
+
 
 .reflection-note h2 {
     margin-top: 0;
 
     font-size: 1.15rem;
 }
+
 
 .reflection-note p {
     margin-bottom: 0;
@@ -424,20 +525,22 @@ h1 {
 
 
 /* ========================================
-   Name Entry
+   NAME ENTRY
 ======================================== */
 
 .name-section {
     margin-top: 35px;
 }
 
+
 .name-section label {
     display: block;
 
-    font-weight: 700;
-
     margin-bottom: 8px;
+
+    font-weight: 700;
 }
+
 
 .name-section input {
     width: 100%;
@@ -447,6 +550,7 @@ h1 {
 
     padding: 12px 14px;
 
+    font-family: inherit;
     font-size: 1rem;
 
     color: var(--oxford-blue);
@@ -458,21 +562,45 @@ h1 {
     border-radius: 10px;
 }
 
+
 .name-section input:focus {
     border-color: var(--blue);
 }
 
+
 .input-error {
+    margin-top: 8px;
+
     color: #9C2B00;
 
     font-weight: 700;
-
-    margin-top: 8px;
 }
 
 
 /* ========================================
-   Directions Navigation
+   PRIVACY NOTE
+======================================== */
+
+.privacy-note {
+    max-width: 650px;
+
+    margin-top: 22px;
+
+    color: var(--grey);
+
+    font-size: 0.85rem;
+
+    line-height: 1.5;
+}
+
+
+.results-privacy {
+    margin-top: 25px;
+}
+
+
+/* ========================================
+   DIRECTIONS NAVIGATION
 ======================================== */
 
 .directions-actions {
@@ -487,106 +615,7 @@ h1 {
 
 
 /* ========================================
-   Accessibility
-======================================== */
-
-a:focus,
-button:focus,
-input:focus {
-    outline: 4px solid var(--mustard);
-
-    outline-offset: 4px;
-}
-
-
-/* ========================================
-   Mobile
-======================================== */
-
-@media (max-width: 760px) {
-
-    .page-wrapper {
-        padding: 20px 12px;
-    }
-
-    .welcome-card,
-    .directions-card {
-        padding: 35px 24px;
-
-        border-radius: 18px;
-    }
-
-    .training-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .response-scale {
-        grid-template-columns: 1fr;
-    }
-
-    .scale-option {
-        min-height: auto;
-
-        flex-direction: row;
-
-        justify-content: flex-start;
-
-        gap: 15px;
-
-        text-align: left;
-    }
-
-    .scale-number {
-        margin: 0;
-    }
-
-    .directions-actions {
-        flex-direction: column-reverse;
-    }
-
-    .directions-actions button {
-        width: 100%;
-    }
-
-    h1 {
-        letter-spacing: -1px;
-    }
-
-}
-/* ========================================
-   ASSESSMENT PAGE
-======================================== */
-
-.assessment-page {
-    min-height: 100vh;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    padding: 40px 20px;
-}
-
-
-.assessment-card {
-    width: 100%;
-    max-width: 950px;
-
-    background: var(--white);
-
-    border-radius: 24px;
-
-    padding: 50px;
-
-    border-top: 8px solid var(--oxford-blue);
-
-    box-shadow:
-        0 15px 45px rgba(12, 35, 64, 0.12);
-}
-
-
-/* ========================================
-   Assessment Header
+   ASSESSMENT HEADER
 ======================================== */
 
 .assessment-header {
@@ -601,13 +630,16 @@ input:focus {
 
 .assessment-eyebrow {
     margin: 0;
+}
 
-    color: var(--blue);
 
-    font-size: 0.8rem;
-    font-weight: 800;
+.assessment-brand {
+    display: flex;
+    flex-direction: column;
 
-    letter-spacing: 1.5px;
+    align-items: flex-end;
+
+    gap: 8px;
 }
 
 
@@ -622,8 +654,13 @@ input:focus {
 }
 
 
+.assessment-brand .learner-name {
+    margin: 0;
+}
+
+
 /* ========================================
-   Progress
+   ASSESSMENT PROGRESS
 ======================================== */
 
 .progress-area {
@@ -671,7 +708,7 @@ input:focus {
 
 
 /* ========================================
-   Question
+   ASSESSMENT QUESTION
 ======================================== */
 
 .question-area {
@@ -707,7 +744,11 @@ input:focus {
 
 
 /* ========================================
-   Answer Choices
+   ASSESSMENT ANSWER CHOICES
+
+   Numbers are deliberately held at the
+   same vertical position. Choices 2 and 4
+   keep the same spacing even without text.
 ======================================== */
 
 .answer-options {
@@ -720,20 +761,19 @@ input:focus {
 
 
 .answer-choice {
-    min-height: 125px;
+    min-height: 135px;
 
     display: flex;
     flex-direction: column;
 
-    justify-content: center;
+    justify-content: flex-start;
     align-items: center;
 
-    gap: 8px;
+    gap: 6px;
 
-    padding: 16px 10px;
+    padding: 28px 10px 16px;
 
-    background: #F6F8F9;
-
+    background: var(--light-grey);
     color: var(--oxford-blue);
 
     border: 2px solid #D4DCDF;
@@ -743,6 +783,8 @@ input:focus {
     font-family: inherit;
 
     cursor: pointer;
+
+    position: relative;
 
     transition:
         border-color 0.15s ease,
@@ -759,13 +801,26 @@ input:focus {
 
 
 .answer-number {
-    font-size: 1.7rem;
+    height: 38px;
 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 1.7rem;
     font-weight: 800;
+
+    line-height: 1;
 }
 
 
 .answer-label {
+    min-height: 35px;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
     font-size: 0.82rem;
 
     line-height: 1.25;
@@ -774,14 +829,12 @@ input:focus {
 }
 
 
-/* Selected state uses color + border + check indicator */
+/* Selected state uses more than color alone */
 
 .answer-choice.selected {
-    background: #E8F3FB;
+    background: var(--light-blue);
 
     border: 4px solid var(--blue);
-
-    position: relative;
 }
 
 
@@ -811,7 +864,7 @@ input:focus {
 
 
 /* ========================================
-   Answer Error
+   ANSWER ERROR
 ======================================== */
 
 .answer-error {
@@ -819,8 +872,7 @@ input:focus {
 
     padding: 12px 16px;
 
-    background: #FFF0E8;
-
+    background: var(--light-pumpkin);
     color: #8A2E00;
 
     border-left: 5px solid var(--pumpkin);
@@ -832,7 +884,7 @@ input:focus {
 
 
 /* ========================================
-   Assessment Navigation
+   ASSESSMENT NAVIGATION
 ======================================== */
 
 .assessment-navigation {
@@ -851,101 +903,16 @@ input:focus {
 
 
 /* ========================================
-   Assessment Mobile
+   RESULTS HEADER
 ======================================== */
 
-@media (max-width: 760px) {
-
-    .assessment-page {
-        padding: 18px 10px;
-        align-items: flex-start;
-    }
-
-
-    .assessment-card {
-        padding: 30px 20px;
-
-        border-radius: 18px;
-    }
-
-
-    .assessment-header {
-        flex-direction: column;
-    }
-
-
-    .learner-name {
-        margin-top: 0;
-    }
-
-
-    .answer-options {
-        grid-template-columns: 1fr;
-    }
-
-
-    .answer-choice {
-        min-height: 70px;
-
-        flex-direction: row;
-
-        justify-content: flex-start;
-
-        gap: 18px;
-
-        padding: 14px 18px;
-    }
-
-
-    .answer-label {
-        text-align: left;
-
-        font-size: 0.95rem;
-    }
-
-
-    .assessment-navigation {
-        flex-direction: column-reverse;
-    }
-
-
-    .assessment-navigation button {
-        width: 100%;
-    }
-
-}
-
-
-/* ========================================
-   RESULTS SCREEN
-======================================== */
-
-.results-card {
-    width: 100%;
-    max-width: 1000px;
-
-    background: var(--white);
-
-    border-radius: 24px;
-
-    padding: 55px;
-
-    border-top: 8px solid var(--oxford-blue);
-
-    box-shadow:
-        0 15px 45px rgba(12, 35, 64, 0.12);
+.results-brand-header {
+    margin-bottom: 0;
 }
 
 
 .results-eyebrow {
     margin: 0 0 10px;
-
-    color: var(--blue);
-
-    font-size: 0.8rem;
-    font-weight: 800;
-
-    letter-spacing: 1.5px;
 }
 
 
@@ -965,16 +932,16 @@ input:focus {
 
     margin-bottom: 45px;
 
+    color: var(--grey);
+
     font-size: 1.15rem;
 
     line-height: 1.7;
-
-    color: var(--grey);
 }
 
 
 /* ========================================
-   Individual Result Sections
+   RESULT SECTIONS
 ======================================== */
 
 .result-section {
@@ -982,30 +949,30 @@ input:focus {
 
     padding: 28px;
 
-    border-radius: 16px;
-
     border: 2px solid #D9DEDE;
+
+    border-radius: 16px;
 }
 
 
 .result-choice {
-    border-left: 8px solid var(--blue);
-
     background: #F4F9FD;
+
+    border-left: 8px solid var(--blue);
 }
 
 
 .result-capability {
-    border-left: 8px solid var(--mustard);
-
     background: #FFFBEB;
+
+    border-left: 8px solid var(--mustard);
 }
 
 
 .result-connection {
-    border-left: 8px solid var(--pumpkin);
-
     background: #FFF6F1;
+
+    border-left: 8px solid var(--pumpkin);
 }
 
 
@@ -1037,9 +1004,9 @@ input:focus {
 
 
 .result-section > p {
-    margin-bottom: 0;
-
     max-width: 760px;
+
+    margin-bottom: 0;
 
     line-height: 1.65;
 }
@@ -1048,28 +1015,27 @@ input:focus {
 .result-score {
     min-width: 110px;
 
-    text-align: right;
-
     color: var(--oxford-blue);
 
     font-size: 2.2rem;
     font-weight: 800;
+
+    text-align: right;
 
     white-space: nowrap;
 }
 
 
 .result-score small {
-    font-size: 1rem;
-
     color: var(--grey);
 
+    font-size: 1rem;
     font-weight: 700;
 }
 
 
 /* ========================================
-   Result Meter
+   RESULT METERS
 ======================================== */
 
 .result-meter {
@@ -1112,7 +1078,7 @@ input:focus {
 
 
 /* ========================================
-   Pattern Note
+   PATTERN NOTE
 ======================================== */
 
 .pattern-note {
@@ -1122,9 +1088,9 @@ input:focus {
 
     background: var(--mint);
 
-    border-radius: 16px;
-
     border-left: 8px solid var(--oxford-blue);
+
+    border-radius: 16px;
 }
 
 
@@ -1148,7 +1114,7 @@ input:focus {
 
 
 /* ========================================
-   Foundation Reflection
+   FOUNDATION RESULTS REFLECTION
 ======================================== */
 
 .foundation-reflection {
@@ -1158,13 +1124,6 @@ input:focus {
 
 .reflection-eyebrow {
     margin-bottom: 8px;
-
-    color: var(--blue);
-
-    font-size: 0.8rem;
-    font-weight: 800;
-
-    letter-spacing: 1.5px;
 }
 
 
@@ -1179,8 +1138,7 @@ input:focus {
 .reflection-grid {
     display: grid;
 
-    grid-template-columns:
-        repeat(3, 1fr);
+    grid-template-columns: repeat(3, 1fr);
 
     gap: 18px;
 }
@@ -1191,9 +1149,9 @@ input:focus {
 
     padding: 24px;
 
-    border-radius: 16px;
-
     border: 2px solid transparent;
+
+    border-radius: 16px;
 }
 
 
@@ -1220,46 +1178,43 @@ input:focus {
 
 
 .reflection-spark {
-    background: #E8F3FB;
+    background: var(--light-blue);
 
     border-color: var(--blue);
 }
 
 
-.reflection-spark
-.reflection-number {
+.reflection-spark .reflection-number {
     color: var(--blue);
 }
 
 
 .reflection-balance {
-    background: #FFF7D1;
+    background: var(--light-mustard);
 
     border-color: var(--mustard);
 }
 
 
-.reflection-balance
-.reflection-number {
+.reflection-balance .reflection-number {
     color: #695500;
 }
 
 
 .reflection-change {
-    background: #FFF0E8;
+    background: var(--light-pumpkin);
 
     border-color: var(--pumpkin);
 }
 
 
-.reflection-change
-.reflection-number {
+.reflection-change .reflection-number {
     color: #A33700;
 }
 
 
 /* ========================================
-   Results Footer
+   RESULTS FOOTER
 ======================================== */
 
 .results-footer {
@@ -1276,107 +1231,13 @@ input:focus {
 .results-footer p {
     max-width: 700px;
 
-    margin:
-        0 auto 25px;
+    margin: 0 auto 25px;
 
     font-size: 1.05rem;
 
     line-height: 1.65;
 }
 
-
-/* ========================================
-   Results Mobile
-======================================== */
-
-@media (max-width: 760px) {
-
-    .results-card {
-        padding: 35px 22px;
-
-        border-radius: 18px;
-    }
-
-
-    .result-top {
-        flex-direction: column;
-    }
-
-
-    .result-score {
-        text-align: left;
-    }
-
-
-    .reflection-grid {
-        grid-template-columns: 1fr;
-    }
-
-}
-/* ========================================
-   BRAND HEADER & LOGO
-======================================== */
-
-.brand-header {
-    display: flex;
-
-    justify-content: space-between;
-    align-items: flex-start;
-
-    gap: 25px;
-}
-
-
-.elevate-logo {
-    width: 95px;
-    height: auto;
-
-    object-fit: contain;
-
-    flex-shrink: 0;
-}
-
-
-.assessment-brand {
-    display: flex;
-    flex-direction: column;
-
-    align-items: flex-end;
-
-    gap: 8px;
-}
-
-
-.assessment-brand .learner-name {
-    margin: 0;
-}
-
-
-/* ========================================
-   PRIVACY NOTE
-======================================== */
-
-.privacy-note {
-    margin-top: 22px;
-
-    max-width: 650px;
-
-    color: var(--grey);
-
-    font-size: 0.85rem;
-
-    line-height: 1.5;
-}
-
-
-.results-privacy {
-    margin-top: 25px;
-}
-
-
-/* ========================================
-   RESULTS BUTTONS
-======================================== */
 
 .results-actions {
     display: flex;
@@ -1390,10 +1251,48 @@ input:focus {
 
 
 /* ========================================
-   SMALL SCREEN BRANDING
+   ACCESSIBILITY
+======================================== */
+
+button:focus-visible,
+input:focus-visible,
+a:focus-visible {
+    outline: 4px solid var(--mustard);
+
+    outline-offset: 4px;
+}
+
+
+/* ========================================
+   MOBILE / TABLET
 ======================================== */
 
 @media (max-width: 760px) {
+
+    .page-wrapper,
+    .assessment-page {
+        padding: 20px 12px;
+
+        align-items: flex-start;
+    }
+
+
+    .welcome-card,
+    .directions-card,
+    .assessment-card,
+    .results-card {
+        padding: 35px 24px;
+
+        border-radius: 18px;
+    }
+
+
+    h1 {
+        letter-spacing: -1px;
+    }
+
+
+    /* Brand */
 
     .brand-header {
         flex-direction: column-reverse;
@@ -1405,13 +1304,148 @@ input:focus {
     }
 
 
+    .assessment-header {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+
     .assessment-brand {
         align-items: flex-start;
     }
 
 
-    .assessment-header {
-        align-items: flex-start;
+    .learner-name {
+        margin-top: 0;
+    }
+
+
+    /* Training cards */
+
+    .training-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Directions scale */
+
+    .response-scale {
+        grid-template-columns: 1fr;
+
+        gap: 10px;
+    }
+
+
+    .scale-option {
+        min-height: 64px;
+
+        flex-direction: row;
+
+        justify-content: flex-start;
+        align-items: center;
+
+        gap: 18px;
+
+        padding: 12px 18px;
+
+        text-align: left;
+    }
+
+
+    .scale-number {
+        width: 34px;
+        height: auto;
+
+        justify-content: flex-start;
+
+        margin: 0;
+
+        flex-shrink: 0;
+    }
+
+
+    /* Directions navigation */
+
+    .directions-actions {
+        flex-direction: column-reverse;
+    }
+
+
+    .directions-actions button {
+        width: 100%;
+    }
+
+
+    /* Assessment answers */
+
+    .answer-options {
+        grid-template-columns: 1fr;
+    }
+
+
+    .answer-choice {
+        min-height: 70px;
+
+        flex-direction: row;
+
+        justify-content: flex-start;
+        align-items: center;
+
+        gap: 18px;
+
+        padding: 14px 18px;
+    }
+
+
+    .answer-number {
+        width: 34px;
+        height: auto;
+
+        justify-content: flex-start;
+
+        flex-shrink: 0;
+    }
+
+
+    .answer-label {
+        min-height: 0;
+
+        justify-content: flex-start;
+        align-items: center;
+
+        text-align: left;
+
+        font-size: 0.95rem;
+    }
+
+
+    /* Assessment navigation */
+
+    .assessment-navigation {
+        flex-direction: column-reverse;
+    }
+
+
+    .assessment-navigation button {
+        width: 100%;
+    }
+
+
+    /* Results */
+
+    .result-top {
+        flex-direction: column;
+    }
+
+
+    .result-score {
+        text-align: left;
+    }
+
+
+    .reflection-grid {
+        grid-template-columns: 1fr;
     }
 
 
@@ -1479,6 +1513,7 @@ input:focus {
     .pattern-note,
     .reflection-card {
         break-inside: avoid;
+
         page-break-inside: avoid;
     }
 
